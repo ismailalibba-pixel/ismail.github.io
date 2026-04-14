@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Book</title>
+</head>
+<body>
+
+<h1>Download My Book</h1>
+<p>Enter your details:</p>
+
+<input type="text" placeholder="Your Name"><br><br>
+<input type="email" placeholder="Your Email"><br><br>
+
+<button onclick="show()">Submit</button>
+
+<div id="download" style="display:none;">
+  <p>Click below to download:</p>
+  <a href="book.pdf" download>Download Book</a>
+</div>
+
+<script>
+function show() {
+  document.getElementById("download").style.display = "block";
+}
+</script>
+
+</body>
+</html>
