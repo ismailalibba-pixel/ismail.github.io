@@ -1,119 +1,77 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Download My Book</title>
+  <title>Ismail Writes</title>
   <style>
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #4facfe, #00f2fe);
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      font-family: Arial;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      text-align: center;
     }
 
-    .card {
-      background: white;
-      padding: 30px;
-      border-radius: 15px;
-      width: 350px;
-      text-align: center;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-      animation: fadeIn 1s ease-in-out;
+    .container {
+      padding: 60px 20px;
     }
 
     h1 {
+      font-size: 40px;
       margin-bottom: 10px;
-      color: #333;
     }
 
     p {
-      color: #666;
-      font-size: 14px;
+      max-width: 500px;
+      margin: auto;
+      opacity: 0.9;
     }
 
-    input {
-      width: 90%;
-      padding: 12px;
-      margin: 10px 0;
-      border-radius: 8px;
-      border: 1px solid #ccc;
-      outline: none;
+    .books {
+      margin-top: 40px;
     }
 
-    input:focus {
-      border-color: #4facfe;
+    .book {
+      background: white;
+      color: black;
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+      margin: 10px;
+      width: 250px;
     }
 
     button {
-      width: 100%;
-      padding: 12px;
-      background: #4facfe;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #667eea;
       color: white;
       border: none;
-      border-radius: 8px;
-      font-size: 16px;
+      border-radius: 5px;
       cursor: pointer;
-      transition: 0.3s;
     }
 
     button:hover {
-      background: #00c6ff;
-    }
-
-    #download {
-      display: none;
-      margin-top: 20px;
-    }
-
-    a button {
-      background: #28a745;
-    }
-
-    a button:hover {
-      background: #218838;
-    }
-
-    @keyframes fadeIn {
-      from {opacity: 0; transform: translateY(20px);}
-      to {opacity: 1; transform: translateY(0);}
+      background: #5a67d8;
     }
   </style>
 </head>
 
 <body>
 
-<div class="card">
-  <h1>📘 Get My Book</h1>
-  <p>Enter your details to download instantly</p>
+<div class="container">
+  <h1>✍️ Ismail Writes</h1>
+  <p>Learn from the best. Discover powerful ideas, knowledge, and insights through my books.</p>
 
-  <input type="text" id="name" placeholder="Your Name">
-  <input type="email" id="email" placeholder="Your Email">
-
-  <button onclick="showDownload()">Get Download Link</button>
-
-  <div id="download">
-    <p>✅ Ready! Click below:</p>
-    <a href="book.pdf" download>
-      <button>Download Book</button>
-    </a>
+  <div class="books">
+    <div class="book">
+      <h3>My First Book</h3>
+      <p>A powerful guide to success and mindset.</p>
+      <a href="form.html">
+        <button>Download</button>
+      </a>
+    </div>
   </div>
 </div>
-
-<script>
-function showDownload() {
-  let name = document.getElementById("name").value;
-  let email = document.getElementById("email").value;
-
-  if(name === "" || email === "") {
-    alert("Please fill all details");
-    return;
-  }
-
-  document.getElementById("download").style.display = "block";
-}
-</script>
 
 </body>
 </html>
