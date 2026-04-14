@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Get Your Book</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      width: 300px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px;
+    }
+
+    button {
+      padding: 10px;
+      width: 100%;
+      background: black;
+      color: white;
+      border: none;
+    }
+
+    #download {
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>Get Your Book</h2>
+
+  <input type="text" id="name" placeholder="Your Name">
+  <input type="email" id="email" placeholder="Your Email">
+
+  <button onclick="showDownload()">Submit</button>
+
+  <div id="download">
+    <p>✅ Your book is ready!</p>
+    <a href="book.pdf" download>
+      <button>Download Now</button>
+    </a>
+  </div>
+</div>
+
+<script>
+function showDownload() {
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+
+  if(name === "" || email === "") {
+    alert("Please fill all details");
+    return;
+  }
+
+  document.getElementById("download").style.display = "block";
+}
+</script>
+
+</body>
+</html>
